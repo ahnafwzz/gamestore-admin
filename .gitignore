@@ -1,0 +1,15 @@
+# kredensial database lokal
+config/koneksi.local.php
+.env
+
+# editor
+.vscode/
+.idea/
+
+# sampah sistem operasi
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# lain-lain
+*.log
